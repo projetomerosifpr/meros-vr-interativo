@@ -62,7 +62,7 @@ public class PlayerController : MonoBehaviour
 
     private void ManageDangerZone()
     {
-        UnityEngine.Debug.Log(ProgressionControler._instance.IsInPolution);
+        // UnityEngine.Debug.Log(ProgressionControler._instance.IsInPolution);
         if(ProgressionControler._instance.IsInPolution) //Not very monkey, but still
         {
             health -= robaloDamage * Time.deltaTime;
