@@ -40,5 +40,11 @@ public class ProgressionControler : MonoBehaviour
         _interctedWithCrab[num] = value;
     }
     
-    
+    public void ResetProgression()
+    {
+        _interctedWithCrab[0] = false;
+        _interctedWithCrab[1] = false;
+        _isInPolution = false;
+        _isInDangerZone = 0;
+    }    
 }

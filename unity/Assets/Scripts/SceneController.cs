@@ -10,6 +10,8 @@ public class SceneController : MonoBehaviour
 
     public IEnumerator LoadScene(string levelSceneName)
     {
+        ProgressionControler._instance.ResetProgression();
+        
         AsyncOperation asyncLoad = SceneManager.LoadSceneAsync(levelSceneName);
 
         asyncLoad.allowSceneActivation = false;

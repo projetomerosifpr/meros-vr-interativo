@@ -12,7 +12,7 @@ public class PlayerController : MonoBehaviour
     private Vignette vignette;
 
     private float trashDamage = 32f;
-    private float robaloDamage = 6.7f;
+    private float polutionDamage = 6.7f;
 
     private string currentSceneName;
 
@@ -62,10 +62,10 @@ public class PlayerController : MonoBehaviour
 
     private void ManageDangerZone()
     {
-        // UnityEngine.Debug.Log(ProgressionControler._instance.IsInPolution);
-        if(ProgressionControler._instance.IsInPolution) //Not very monkey, but still
+        UnityEngine.Debug.Log(ProgressionControler._instance.IsInPolution);
+        if(ProgressionControler._instance.IsInPolution) //Not very monkey, but still // No, it is very monkey
         {
-            health -= robaloDamage * Time.deltaTime;
+            health -= polutionDamage * Time.deltaTime;
             if (health <= 0) Die();
             vignette.intensity.value = 1f - (float)health/(float)maxHealth;
             healDelay = maxHealDelay;

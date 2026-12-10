@@ -4,30 +4,26 @@ using UnityEngine;
 
 public class DangerZoneAlert : MonoBehaviour
 {
-    public ShowInfo info;
+    [SerializeField] private bool isPollution = false;
+    [SerializeField] private Texture cardTexture;
 
-    public void Start()
-    {
-        info = gameObject.GetComponent<ShowInfo>();
-    }
     public void OnTriggerEnter(Collider other)
     {
         if(other.gameObject.CompareTag("Player"))
         {
             ProgressionControler._instance.IsInDangerZone++;
             
-            if(info == null)
+            if(isPollution)
             {
                 ProgressionControler._instance.IsInPolution = true;
                 UnityEngine.Debug.Log("Is in pollution");
                 return;
             }
-            if(info != null)
+            else
             {
-                info.ShowInfoOnVision();
+                ShowInfo._instance.ShowInfoOnVision(cardTexture);
                 return;
-            }
-            
+            }            
         }
     }
 
@@ -35,21 +31,20 @@ public class DangerZoneAlert : MonoBehaviour
     {
         if(other == null)return;
         
-            if(other.gameObject.CompareTag("Player"))
-            {
-                ProgressionControler._instance.IsInDangerZone--;
+        if(other.gameObject.CompareTag("Player"))
+        {
+            ProgressionControler._instance.IsInDangerZone--;
 
-            if(info == null)
+            if(isPollution)
             {
                 ProgressionControler._instance.IsInPolution = true;
                 return;
             }
-            if(info != null)
+            else
             {
-                info.HideInfoOutVision();
+                ShowInfo._instance.HideInfoOutVision();
                 return;
             }
-                
-            }
+        }
     }
 }

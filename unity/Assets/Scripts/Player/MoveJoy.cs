@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class MoveJoy : MonoBehaviour
 {
-    public float speed = 1f;
+    public float speed = 12f;
 
     private Rigidbody rb;
     void Start()
@@ -13,7 +13,8 @@ public class MoveJoy : MonoBehaviour
     void FixedUpdate()
     {
         Vector3 move = Camera.main.transform.forward * Input.GetAxis("Vertical") * speed;
-        transform.Translate(move * Time.deltaTime, Space.Self);
-        rb.linearVelocity = Vector3.zero;
+        rb.linearVelocity = move * speed * Time.deltaTime; // SÓ ISSO E O BIXO PARA DE CLIPAR UKOYFGIUYGFVOIUGOVI
+        // transform.Translate(move * Time.deltaTime, Space.Self);
+        // rb.linearVelocity = Vector3.zero;
     }
 }

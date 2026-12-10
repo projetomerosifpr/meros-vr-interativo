@@ -9,16 +9,24 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 44615ca4bc3164e4a8af88969319a168, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 3.8529143
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 44615ca4bc3164e4a8af88969319a168, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 3.6459835
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 44615ca4bc3164e4a8af88969319a168, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 12.70329
+      value: 7.575
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 44615ca4bc3164e4a8af88969319a168, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.849145
+      value: 2.036
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 44615ca4bc3164e4a8af88969319a168, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 12.870054
+      value: 12.103
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 44615ca4bc3164e4a8af88969319a168, type: 3}
       propertyPath: m_LocalRotation.w
@@ -83,5 +91,105 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 44615ca4bc3164e4a8af88969319a168, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2157084436490022474}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 44615ca4bc3164e4a8af88969319a168, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3070193793939584350}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 44615ca4bc3164e4a8af88969319a168, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 9163897431522694531}
   m_SourcePrefab: {fileID: 100100000, guid: 44615ca4bc3164e4a8af88969319a168, type: 3}
+--- !u!1 &2751899684315229419 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 44615ca4bc3164e4a8af88969319a168, type: 3}
+  m_PrefabInstance: {fileID: 3094500705844810170}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2157084436490022474
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2751899684315229419}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0b148fe25e99eb48b9724523833bab1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Delegates:
+  - eventID: 0
+    callback:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 0}
+          m_TargetAssemblyTypeName: ShowInfo, Assembly-CSharp
+          m_MethodName: ShowInfoOnVision
+          m_Mode: 2
+          m_Arguments:
+            m_ObjectArgument: {fileID: 2800000, guid: 4456197ef173a2f4980937777f79bd06, type: 3}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Texture, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+  - eventID: 1
+    callback:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 0}
+          m_TargetAssemblyTypeName: ShowInfo, Assembly-CSharp
+          m_MethodName: HideInfoOutVision
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+--- !u!114 &3070193793939584350
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2751899684315229419}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a047c60d93416b4b8bb6637a94729e4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EggsMovement
+  minAmplitudeY: 0.5
+  maxAmplitudeY: 0
+  minAmplitudeZ: 0.25
+  maxAmplitudeZ: 0
+  minSpeed: 0.5
+  maxSpeed: 1.5
+--- !u!136 &9163897431522694531
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2751899684315229419}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.07292035
+  m_Height: 0.16918392
+  m_Direction: 1
+  m_Center: {x: 0.050692767, y: -0.05978438, z: 0.032155868}

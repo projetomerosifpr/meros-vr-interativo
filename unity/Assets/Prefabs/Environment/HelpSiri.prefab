@@ -410,6 +410,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 7795822648673745040, guid: 30512e0702219be43930073396207bca, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3110859849548502304}
+    - targetCorrespondingSourceObject: {fileID: 7795822648673745040, guid: 30512e0702219be43930073396207bca, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4841821748538212410}
+    - targetCorrespondingSourceObject: {fileID: 7795822648673745040, guid: 30512e0702219be43930073396207bca, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7861006652447114645}
   m_SourcePrefab: {fileID: 100100000, guid: 30512e0702219be43930073396207bca, type: 3}
 --- !u!1 &4619912123149620628 stripped
 GameObject:
@@ -433,6 +439,72 @@ MonoBehaviour:
   TargetPos: {fileID: 817322650896682373}
   Player: {fileID: 0}
   index: 0
+--- !u!65 &4841821748538212410
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4619912123149620628}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 3, y: 1, z: 3}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &7861006652447114645
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4619912123149620628}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0b148fe25e99eb48b9724523833bab1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.EventSystems.EventTrigger
+  m_Delegates:
+  - eventID: 0
+    callback:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 0}
+          m_TargetAssemblyTypeName: ShowInfo, Assembly-CSharp
+          m_MethodName: ShowInfoOnVision
+          m_Mode: 2
+          m_Arguments:
+            m_ObjectArgument: {fileID: 2800000, guid: 682d8b70985017647b363828282eab6b, type: 3}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Texture, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+  - eventID: 1
+    callback:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 0}
+          m_TargetAssemblyTypeName: ShowInfo, Assembly-CSharp
+          m_MethodName: HideInfoOutVision
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
 --- !u!4 &5428782818365460270 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7456698509510894122, guid: 30512e0702219be43930073396207bca, type: 3}

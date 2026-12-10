@@ -9,6 +9,8 @@ public class Crab : MonoBehaviour
     [SerializeField] private Transform Player;
     [SerializeField] private int index;
     
+    [SerializeField] private LightGuide lightGuide;
+
     private Vector3 speed;
     private bool isFreed = false;
     private bool isOnPosition = false;
@@ -19,7 +21,9 @@ public class Crab : MonoBehaviour
             if(Net!=null) Net.CutNet();
             plane.SetActive(true);
             isFreed = true;
+            lightGuide?.ActivateNextLight();
         }
+
         if(isFreed)
         {
             transform.position = Vector3.SmoothDamp(transform.position, TargetPos.position, ref speed, 3);
@@ -29,6 +33,7 @@ public class Crab : MonoBehaviour
                 isFreed = false;
             }
         }
+        
         if(isOnPosition) 
         {
             transform.rotation = Quaternion.Slerp(transform.rotation, Quaternion.LookRotation(Player.position - transform.position), 0.8f * Time.deltaTime);

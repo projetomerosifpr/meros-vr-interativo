@@ -10,7 +10,6 @@ GameObject:
   m_Component:
   - component: {fileID: 5339973463840535225}
   - component: {fileID: 727042642812493324}
-  - component: {fileID: 7836425836999793436}
   m_Layer: 0
   m_Name: OvasGathering
   m_TagString: Untagged
@@ -59,20 +58,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.15915966, y: 0.20264035, z: 0.1623702}
   m_Center: {x: -0.014129162, y: -0.016377062, z: 0.040263414}
---- !u!114 &7836425836999793436
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5998485494102472977}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 42868f9490122d54ba1611a1417947bb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ShowInfo
-  info: {fileID: 0}
-  cardTexture: {fileID: 2800000, guid: e059b42c7947c3c4f904d10117c6c991, type: 3}
 --- !u!1001 &3881696428596917135
 PrefabInstance:
   m_ObjectHideFlags: 0
